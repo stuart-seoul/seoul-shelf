@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seoul Shelf — Olive Young prices, read off the shelf</title>
+<meta name="description" content="Real Seoul shelf reports: Olive Young prices, the Korean tax-refund rules and how to read any shelf tag, read in store in Seoul and written in plain English.">
+<meta name="theme-color" content="#4E6153">
+<meta property="og:title" content="Seoul Shelf — Olive Young prices, read off the shelf">
+<meta property="og:description" content="The Korean tax refund in four rules, how to read any shelf tag in 10 seconds, and the guide — written from shelf reports photographed in Seoul.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --sage:#4E6153;
+    --sage-deep:#3C4C41;
+    --cream:#F7F1E7;
+    --card:#FFFDF8;
+    --ink:#2C382F;
+    --body:#55645A;
+    --grey:#8C968A;
+    --rule:#E3DDCE;
+    --tint:#EDF1EA;
+    --serif:Georgia,"Times New Roman",Times,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--sage);text-decoration:none;border-bottom:1px solid rgba(78,97,83,.28)}
+  a:active,a:hover{border-bottom-color:var(--sage)}
+  :focus-visible{outline:3px solid rgba(78,97,83,.45);outline-offset:2px;border-radius:6px}
+
+  .shell{max-width:620px;margin:0 auto;padding:0 0 40px}
+
+  /* ---------- header ---------- */
+  .top{
+    background:var(--sage);
+    color:var(--cream);
+    padding:26px 22px 30px;
+    border-radius:0 0 20px 20px;
+  }
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand svg{flex:0 0 auto;display:block}
+  .brand .name{
+    font-family:var(--serif);
+    font-size:19px;
+    letter-spacing:.01em;
+  }
+  .brand .handle{
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    opacity:.72;
+    margin-left:auto;
+    white-space:nowrap;
+  }
+  .top h1{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:31px;
+    line-height:1.16;
+    margin:22px 0 10px;
+    letter-spacing:-.005em;
+  }
+  .top p{
+    margin:0;
+    font-size:15.5px;
+    line-height:1.5;
+    color:rgba(247,241,231,.86);
+    max-width:31em;
+  }
+  .top .from{
+    margin-top:18px;
+    font-size:13px;
+    letter-spacing:.02em;
+    color:rgba(247,241,231,.66);
+  }
+  .top .from a{color:var(--cream);border-bottom-color:rgba(247,241,231,.45)}
+
+  /* ---------- intro line ---------- */
+  .intro{
+    padding:20px 22px 2px;
+    font-size:14px;
+    color:var(--grey);
+    line-height:1.5;
+  }
+  .intro strong{color:var(--body);font-weight:600}
+
+  /* ---------- cards ---------- */
+  .cards{padding:14px 14px 0}
+  .card{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-radius:16px;
+    padding:18px 18px 20px;
+    margin-bottom:14px;
+    box-shadow:0 1px 0 rgba(44,56,47,.03);
+  }
+  .label{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--grey);
+    margin:0 0 14px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--rule);
+  }
+  .label b{
+    font-weight:600;
+    color:var(--sage);
+    margin-right:6px;
+  }
+  .card h2{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:22px;
+    line-height:1.22;
+    color:var(--sage);
+    margin:0 0 6px;
+    letter-spacing:-.005em;
+  }
+  .card .lead{
+    margin:0 0 14px;
+    font-size:14.5px;
+    color:var(--body);
+    line-height:1.5;
+  }
+
+  ul.plain,ol.plain{margin:0;padding:0;list-style:none}
+  ul.plain li,ol.plain li{
+    position:relative;
+    padding:0 0 0 22px;
+    margin:0 0 9px;
+    font-size:14.5px;
+    line-height:1.45;
+    color:var(--body);
+  }
+  ul.plain li:last-child,ol.plain li:last-child{margin-bottom:0}
+  ul.plain li::before{
+    content:"";
+    position:absolute;
+    left:4px;top:.52em;
+    width:7px;height:7px;
+    border-radius:50%;
+    background:var(--sage);
+    opacity:.55;
+  }
+  ol.plain{counter-reset:step}
+  ol.plain li{counter-increment:step}
+  ol.plain li::before{
+    content:counter(step);
+    position:absolute;
+    left:0;top:.02em;
+    width:16px;
+    font-family:var(--serif);
+    font-size:14px;
+    color:var(--sage);
+  }
+  ul.plain li strong,ol.plain li strong{color:var(--ink);font-weight:600}
+  .won{white-space:nowrap}
+
+  /* ---------- expandable detail ---------- */
+  details{
+    margin-top:14px;
+    border-top:1px solid var(--rule);
+    padding-top:12px;
+  }
+  summary{
+    list-style:none;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+    color:var(--sage);
+    display:flex;
+    align-items:center;
+    gap:9px;
+    min-height:44px;
+    padding:4px 0;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{
+    content:"+";
+    flex:0 0 auto;
+    display:grid;
+    place-items:center;
+    width:22px;height:22px;
+    border:1px solid rgba(78,97,83,.35);
+    border-radius:50%;
+    font-weight:400;
+    font-size:15px;
+    line-height:1;
+    color:var(--sage);
+  }
+  details[open] summary::before{content:"–"}
+  details[open] summary{padding-bottom:10px}
+  .detail p{
+    margin:0 0 10px;
+    font-size:14px;
+    line-height:1.5;
+    color:var(--body);
+  }
+  .detail p:last-child{margin-bottom:0}
+  .detail h3{
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--grey);
+    font-weight:600;
+    margin:16px 0 8px;
+  }
+  table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:14px;
+    margin:0 0 4px;
+  }
+  th,td{
+    text-align:left;
+    padding:8px 0;
+    border-bottom:1px solid var(--rule);
+    color:var(--body);
+  }
+  th{
+    font-size:10.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--grey);
+    font-weight:600;
+    padding-top:0;
+  }
+  td:last-child,th:last-child{text-align:right;white-space:nowrap;color:var(--ink);font-weight:600}
+  tr:last-child td{border-bottom:0}
+  .note{
+    background:var(--tint);
+    border-radius:10px;
+    padding:12px 13px;
+    font-size:13.5px;
+    line-height:1.5;
+    color:var(--body);
+    margin:12px 0 0;
+  }
+  .note b{color:var(--ink)}
+  .read{
+    margin:12px 0 0;
+    font-size:12px;
+    color:var(--grey);
+    line-height:1.45;
+  }
+
+  /* ---------- coming-soon rows ---------- */
+  .soon{
+    border:1px dashed rgba(78,97,83,.32);
+    border-radius:12px;
+    padding:13px 14px;
+    margin-top:12px;
+  }
+  .lead + .soon{margin-top:0}
+  .soon .row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .soon h3{
+    font-size:15px;
+    margin:0;
+    color:var(--ink);
+    font-weight:600;
+  }
+  .pill{
+    font-size:10.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--sage);
+    background:var(--tint);
+    border-radius:999px;
+    padding:3px 9px;
+    white-space:nowrap;
+  }
+  .soon p{
+    margin:6px 0 0;
+    font-size:13.5px;
+    line-height:1.5;
+    color:var(--body);
+  }
+
+  .btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    width:100%;
+    min-height:48px;
+    margin-top:14px;
+    padding:13px 16px;
+    border-radius:12px;
+    background:var(--sage);
+    color:var(--cream);
+    font-size:15px;
+    font-weight:600;
+    text-align:center;
+    border:1px solid var(--sage);
+  }
+  .btn:active{background:var(--sage-deep)}
+  .btn.muted{
+    background:transparent;
+    color:var(--sage);
+    border:1px dashed rgba(78,97,83,.45);
+    font-weight:600;
+  }
+
+  /* ---------- footer ---------- */
+  .foot{
+    padding:26px 22px 0;
+    border-top:1px solid var(--rule);
+    margin:22px 14px 0;
+    font-size:12.5px;
+    line-height:1.55;
+    color:var(--grey);
+  }
+  .foot p{margin:0 0 10px}
+  .foot .sig{
+    font-family:var(--serif);
+    font-size:15px;
+    color:var(--sage);
+    margin-bottom:14px;
+  }
+  .foot a{color:var(--body);border-bottom-color:var(--rule)}
+
+  @media (min-width:560px){
+    .top h1{font-size:35px}
+    .card{padding:22px 22px 24px}
+    .cards{padding:18px 22px 0}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    details{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <header class="top">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <g fill="none" stroke="#F7F1E7" stroke-width="1.6" stroke-linecap="round">
+          <path d="M3 24.5h24"/>
+          <path d="M7 24.5V13.2h4.6v11.3"/>
+          <path d="M13.6 24.5V8.6h4.6v15.9"/>
+          <path d="M20.2 24.5v-7.1h4.6v7.1"/>
+        </g>
+      </svg>
+      <span class="name">Seoul Shelf</span>
+      <span class="handle">@seoulshelf.kr</span>
+    </div>
+    <h1>The Seoul shelf, in plain&nbsp;English.</h1>
+    <p>Olive Young prices, shade charts and the tax-refund rules — photographed and read in stores in Seoul, then written for the trip you are planning.</p>
+    <p class="from">New shelf report on Instagram every few days · <a href="https://www.instagram.com/seoulshelf.kr/">@seoulshelf.kr</a></p>
+  </header>
+
+  <p class="intro"><strong>Start with the two things that save the most money:</strong> the refund counter, and the tag itself.</p>
+
+  <div class="cards">
+
+    <!-- 01 · TAX REFUND -->
+    <section class="card" aria-labelledby="tax">
+      <p class="label"><b>01</b> Tax refund</p>
+      <h2 id="tax">Korean tax refund, in four rules</h2>
+      <p class="lead">Buy in the store, show the passport, take the VAT back at the counter before you leave — not at the airport.</p>
+      <ul class="plain">
+        <li><strong class="won">₩ 15,000 minimum</strong> per receipt, tax included.</li>
+        <li><strong>Physical passport only.</strong> A photo or a copy on your phone is refused at the counter.</li>
+        <li><strong class="won">Under ₩ 1,000,000</strong> in one purchase, and <strong class="won">₩ 5,000,000</strong> of refunds per trip.</li>
+        <li><strong>Non-resident, staying six months or less.</strong> Goods must be new and unopened, and leave Korea within three months.</li>
+      </ul>
+
+      <details>
+        <summary>What the counter actually pays</summary>
+        <div class="detail">
+          <table>
+            <thead>
+              <tr><th scope="col">Receipt total</th><th scope="col">Back in cash</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="won">₩ 15,000 – 29,999</td><td class="won">₩ 1,000</td></tr>
+              <tr><td class="won">₩ 30,000 – 49,999</td><td class="won">₩ 2,000</td></tr>
+              <tr><td class="won">₩ 50,000 – 74,999</td><td class="won">₩ 3,000</td></tr>
+              <tr><td class="won">₩ 75,000 – 99,999</td><td class="won">₩ 5,000</td></tr>
+              <tr><td class="won">₩ 100,000 – 124,999</td><td class="won">₩ 7,000</td></tr>
+            </tbody>
+          </table>
+          <p class="note"><b>Ignore the “5–8%” headline.</b> That range is what the operators quote, and it only holds on a bigger basket. A <span class="won">₩ 25,500</span> cushion pays back <span class="won">₩ 1,000</span> — 3.9%. Read the table, not the percentage.</p>
+          <h3>Where it runs</h3>
+          <p>At 110+ Olive Young stores in the tourist districts. There is no public store list, so look for the <em>IMMEDIATE TAX REFUND</em> sign at the entrance before you shop.</p>
+          <h3>What does not qualify</h3>
+          <p>Sanitary goods, shopping bags and dried fruit are excluded from the refund.</p>
+          <p class="read">Rules read 4 Dec 2026 from VISITKOREA, Olive Young’s Global FAQ and the Global Tax Free table. Korean rules change with the tax year — re-check before a trip.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 02 · THE TAG -->
+    <section class="card" aria-labelledby="tag">
+      <p class="label"><b>02</b> The shelf tag</p>
+      <h2 id="tag">How to read any shelf tag in 10 seconds</h2>
+      <p class="lead">Most Korean price tags print two or three numbers. Only the bold one is the price you are being charged.</p>
+      <ol class="plain">
+        <li><strong>The first number is the regular price</strong> — often struck through, sometimes not.</li>
+        <li><strong>The middle number is the sale step.</strong> If it is there, the real discount is bigger than it looks.</li>
+        <li><strong>The bold number is what you pay.</strong> Compare it to the first number, not to the middle one.</li>
+      </ol>
+
+      <details>
+        <summary>The % chip, and the one-day card</summary>
+        <div class="detail">
+          <h3>Measured from the first number</h3>
+          <p><span class="won">₩ 43,000</span> down to <span class="won">₩ 26,600</span> prints <b>38%</b>. <span class="won">₩ 37,000</span> down to <span class="won">₩ 25,100</span> prints <b>32%</b>. So a tag that looks like a small step off the middle number can be a third off the shelf price — read the chip, then check it against the first figure.</p>
+          <h3>The red card is dated</h3>
+          <p>A red <em>Today’s Deal</em> card prints its own date and charges that day only. If the date on the card has passed, the price has too — do not plan a trip around it.</p>
+          <h3>The place badges</h3>
+          <p><span lang="ko">1위</span> / <span lang="ko">2위</span> / <span lang="ko">3위</span> mean 1st, 2nd and 3rd in that category. Olive Young’s Global site lists the winners but never prints the place, so the shelf is the only place the ranking exists.</p>
+          <p class="read">Tags read in store, 2–4 Dec 2026. Seoul in-store prices in KRW; Olive Young Global runs its own prices and dates.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 03 · THE GUIDE -->
+    <section class="card" aria-labelledby="guide">
+      <p class="label"><b>03</b> The guide</p>
+      <h2 id="guide">Seoul shelf guide, v1</h2>
+      <p class="lead">Eight chapters, written from the shelf reports on Instagram rather than from a brand brief. What is inside:</p>
+      <ul class="plain">
+        <li><strong>Read the tag in 10 seconds</strong> — the three numbers, and which one the register takes.</li>
+        <li><strong>The awards shelf</strong> — 158 products, 38 categories, and the <span lang="ko">1위</span> place that Olive Young Global never prints.</li>
+        <li><strong>The tax refund</strong> — four rules, the tier table, and a <span class="won">₩ 25,500</span> basket worked down to <span class="won">₩ 24,500</span>.</li>
+        <li><strong>One cushion, three checkouts</strong> — Seoul, the US site and the Global site, with the tax and the packing inside the maths.</li>
+        <li><strong>The shade chart and the gift wall</strong> — what C and N mean, plus the white price card and the red one that is a deadline.</li>
+        <li><strong>Three baskets, and a checklist you print</strong> — what the shelf costs at each size, and one page to carry into the store.</li>
+      </ul>
+
+      <div class="soon">
+        <div class="row"><h3>Guide v1</h3><span class="pill">Coming 18 Dec</span></div>
+        <p>A PDF for the phone, priced as a trip tool rather than a book. Every price in it carries the date it was read; the link goes here the hour it is live.</p>
+      </div>
+
+      <div class="soon">
+        <div class="row"><h3>Olive Young Global reward link</h3><span class="pill">Coming soon</span></div>
+        <p>For shopping from outside Korea: a reward code that takes 5% off an Olive Young Global order. Nothing to click yet — this page is the honest placeholder.</p>
+      </div>
+
+      <a class="btn" href="https://www.instagram.com/seoulshelf.kr/">Follow the shelf reports</a>
+      <a class="btn muted" href="#tax">Read the refund rules again</a>
+    </section>
+
+  </div>
+
+  <footer class="foot">
+    <p class="sig">Seoul Shelf · @seoulshelf.kr</p>
+    <p>Every price and rule on this page was read in a Seoul store or on the programme’s own page, and carries the date it was read. Prices are Seoul in-store, in KRW. Olive Young Global runs its own prices, shade range and dates.</p>
+    <p>Seoul Shelf is an independent shelf-report account. It is not affiliated with, endorsed by, or sponsored by Olive Young or CJ.</p>
+    <p>Page last updated 4 Dec 2026 · <a href="https://www.instagram.com/seoulshelf.kr/">Instagram</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
